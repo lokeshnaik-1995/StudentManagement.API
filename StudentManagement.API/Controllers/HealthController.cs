@@ -12,8 +12,10 @@ namespace StudentManagement.API.Controllers
         {
             return Ok(new
             {
+                Code=200,
                 Status = "Healthy",
-                Message = "Student Management API is running successfully."
+                Message = "Student Management API is running successfully.",
+                IsActive=true,
             });
         }
     }
